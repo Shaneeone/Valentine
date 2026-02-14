@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Intro Message Screen -->
+  <div class="intro-message" id="introScreen">
+    <div class="intro-content">
+      <h1 class="intro-title">Happy Valentine's Day Babyyy! 💕</h1>
+      <p class="intro-text">
+        Sorry kung wala akong bigay na flowers ngayon valentine,<br>
+        for now eto na lang muna HAHAHAAH,<br>
+        hoping that you'll appreciate this.
+      </p>
+      <p class="intro-love">I love you big time bossing ❤️</p>
+      <button class="intro-button" id="showBouquet">Click to see your surprise 💐</button>
+    </div>
+  </div>
+
+  <!-- Bouquet Container - Hidden Initially -->
+  <div id="bouquetContainer" style="display: none;">
+    <!-- Message overlay -->
+    <div class="message-overlay">
+      <h1 class="message-text">Happy Valentine's Day 💐</h1>
+    </div>
+
+    <!-- Sky Background -->
+    <div class="sky">
+      <div class="sun"></div>
+      <div class="cloud cloud--1"></div>
+      <div class="cloud cloud--2"></div>
+    </div>
+
+    <!-- Bouquet Wrapper -->
+    <div class="bouquet-wrapper">
+      
+      <!-- Wrapping Paper/Ribbon -->
+      <div class="bouquet-wrap">
+        <div class="ribbon ribbon--left"></div>
+        <div class="ribbon ribbon--right"></div>
+        <div class="wrap-paper"></div>
+        <div class="bow">
+          <div class="bow-loop bow-loop--left"></div>
+          <div class="bow-loop bow-loop--right"></div>
+          <div class="bow-knot"></div>
+          <div class="bow-tail bow-tail--left"></div>
+          <div class="bow-tail bow-tail--right"></div>
+        </div>
+      </div>
+
+      <!-- Rose 1 -->
+      <div class="stem-container stem-container--1">
+        <div class="stem">
+          <div class="leaf leaf--1"></div>
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="rose rose--red">
+          <div class="rose__petal" style="--rotate: 0deg;"></div>
+          <div class="rose__petal" style="--rotate: 72deg;"></div>
+          <div class="rose__petal" style="--rotate: 144deg;"></div>
+          <div class="rose__petal" style="--rotate: 216deg;"></div>
+          <div class="rose__petal" style="--rotate: 288deg;"></div>
+          <div class="rose__inner">
+            <div class="rose__petal rose__petal--inner" style="--rotate: 36deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 108deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 180deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 252deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 324deg;"></div>
+          </div>
+          <div class="rose__center"></div>
+        </div>
+      </div>
+
+      <!-- Rose 2 -->
+      <div class="stem-container stem-container--2">
+        <div class="stem">
+          <div class="leaf leaf--1"></div>
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="rose rose--pink">
+          <div class="rose__petal" style="--rotate: 0deg;"></div>
+          <div class="rose__petal" style="--rotate: 72deg;"></div>
+          <div class="rose__petal" style="--rotate: 144deg;"></div>
+          <div class="rose__petal" style="--rotate: 216deg;"></div>
+          <div class="rose__petal" style="--rotate: 288deg;"></div>
+          <div class="rose__inner">
+            <div class="rose__petal rose__petal--inner" style="--rotate: 36deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 108deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 180deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 252deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 324deg;"></div>
+          </div>
+          <div class="rose__center"></div>
+        </div>
+      </div>
+
+      <!-- Rose 3 -->
+      <div class="stem-container stem-container--3">
+        <div class="stem stem--tall">
+          <div class="leaf leaf--1"></div>
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="rose rose--red">
+          <div class="rose__petal" style="--rotate: 0deg;"></div>
+          <div class="rose__petal" style="--rotate: 72deg;"></div>
+          <div class="rose__petal" style="--rotate: 144deg;"></div>
+          <div class="rose__petal" style="--rotate: 216deg;"></div>
+          <div class="rose__petal" style="--rotate: 288deg;"></div>
+          <div class="rose__inner">
+            <div class="rose__petal rose__petal--inner" style="--rotate: 36deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 108deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 180deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 252deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 324deg;"></div>
+          </div>
+          <div class="rose__center"></div>
+        </div>
+      </div>
+
+      <!-- Tulip Purple -->
+      <div class="stem-container stem-container--4">
+        <div class="stem stem--tall">
+          <div class="leaf leaf--tulip"></div>
+        </div>
+        <div class="tulip tulip--purple">
+          <div class="tulip__petal tulip__petal--1"></div>
+          <div class="tulip__petal tulip__petal--2"></div>
+          <div class="tulip__petal tulip__petal--3"></div>
+          <div class="tulip__center"></div>
+        </div>
+      </div>
+
+      <!-- Sunflower -->
+      <div class="stem-container stem-container--5">
+        <div class="stem">
+          <div class="leaf leaf--1"></div>
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="sunflower">
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__petal"></div>
+          <div class="sunflower__center"></div>
+        </div>
+      </div>
+
+      <!-- Tulip Yellow -->
+      <div class="stem-container stem-container--6">
+        <div class="stem">
+          <div class="leaf leaf--tulip"></div>
+        </div>
+        <div class="tulip tulip--yellow">
+          <div class="tulip__petal tulip__petal--1"></div>
+          <div class="tulip__petal tulip__petal--2"></div>
+          <div class="tulip__petal tulip__petal--3"></div>
+          <div class="tulip__center"></div>
+        </div>
+      </div>
+
+      <!-- Daisies -->
+      <div class="stem-container stem-container--7">
+        <div class="stem stem--short">
+          <div class="leaf leaf--small"></div>
+        </div>
+        <div class="daisy">
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__center"></div>
+        </div>
+      </div>
+
+      <div class="stem-container stem-container--8">
+        <div class="stem stem--short">
+          <div class="leaf leaf--small"></div>
+        </div>
+        <div class="daisy">
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__center"></div>
+        </div>
+      </div>
+
+      <div class="stem-container stem-container--9">
+        <div class="stem stem--short">
+          <div class="leaf leaf--small"></div>
+        </div>
+        <div class="daisy">
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__petal"></div>
+          <div class="daisy__center"></div>
+        </div>
+      </div>
+
+      <!-- Rose 4 -->
+      <div class="stem-container stem-container--10">
+        <div class="stem">
+          <div class="leaf leaf--1"></div>
+          <div class="leaf leaf--2"></div>
+        </div>
+        <div class="rose rose--pink">
+          <div class="rose__petal" style="--rotate: 0deg;"></div>
+          <div class="rose__petal" style="--rotate: 72deg;"></div>
+          <div class="rose__petal" style="--rotate: 144deg;"></div>
+          <div class="rose__petal" style="--rotate: 216deg;"></div>
+          <div class="rose__petal" style="--rotate: 288deg;"></div>
+          <div class="rose__inner">
+            <div class="rose__petal rose__petal--inner" style="--rotate: 36deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 108deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 180deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 252deg;"></div>
+            <div class="rose__petal rose__petal--inner" style="--rotate: 324deg;"></div>
+          </div>
+          <div class="rose__center"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sparkles -->
+    <div class="sparkle sparkle--1">💖</div>
+    <div class="sparkle sparkle--2">✨</div>
+    <div class="sparkle sparkle--3">💕</div>
+    <div class="sparkle sparkle--4">✨</div>
+    <div class="sparkle sparkle--5">💖</div>
+  </div>
+
+  <script>
+    document.getElementById('showBouquet').addEventListener('click', function() {
+      const intro = document.getElementById('introScreen');
+      const bouquet = document.getElementById('bouquetContainer');
+      
+      intro.style.transition = 'opacity 1s';
+      intro.style.opacity = '0';
+      
+      setTimeout(function() {
+        intro.style.display = 'none';
+        bouquet.style.display = 'block';
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
